@@ -7,17 +7,17 @@ Instruções para configurar e rodar o projeto na máquina local
 
 ## Ferramentas
 1. Gerenciador de banco de dados:
-   * [DBeaver](https://dbeaver.io) (linux, windows e mac)
+   * [DBeaver](https://dbeaver.io) (windows, mac e linux)
    * [HeidiSQL](https://www.heidisql.com/) (windows)
-   * [TablePlus](https://tableplus.com/) (mac, windows e linux) ou outros.
+   * [TablePlus](https://tableplus.com/) (windows, mac e linux)
+   * [DataGrip](https://www.jetbrains.com/pt-br/datagrip/) (windows, mac e linux) (pago, mas free com o [student pack](https://education.github.com/pack/offers))
 2. API client:
    * [Insomnia](https://insomnia.rest/)
    * [Postman](https://www.postman.com/)
 
 ## Navegando no repositório
-O repositório possui os projetos de front e back, além de um utilitário para configurar o banco de dados, organizados por meio do yarn workspaces.
+O repositório possui os projetos de front e back, além de um utilitário para configurar o banco de dados, organizados por meio do [yarn workspaces](https://yarnpkg.com/features/workspaces).
 Esses projetos estão no diretório _packages_. Para rodar os comandos de um projeto específico é necessário navegar para o diretório correspondente.
-> Note: Talvez tenha outra forma, mas eu não conheço. Se alguém souber ou descobrir coloca aqui.
 
 ## Executando o projeto
 ### Banco de dados
@@ -54,6 +54,8 @@ const config = {
 ```
 
 Navegue para `packages/store` e execute `yarn db:up` para subir migrations e seeds.
+
+Esse é um bom momento para configurar o cliente de banco de dados e navegar nas tabelas e dados disponíveis.
 
 ### Front-end
 > TODO: preencher .env
