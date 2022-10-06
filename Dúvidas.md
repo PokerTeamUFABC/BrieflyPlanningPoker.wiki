@@ -1,0 +1,3 @@
+Lista de dúvidas para levarmos para Aline e Lucca na segunda (10/10)
+
+* ...
