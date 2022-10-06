@@ -1,1 +1,2 @@
-Welcome to the BrieflyPlanningPoker wiki!
+Conteúdo:
+* [Setup](https://github.com/PokerTeamUFABC/BrieflyPlanningPoker/wiki/Setup)
