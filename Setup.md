@@ -6,6 +6,6 @@ Dependências:
 3. Docker e docker-compose
 
 Recomendações:
-1. Gerenciador de banco de dados: [DBeaver](https://dbeaver.io) (linux, windows e mac), [HeidiSQL](https://www.heidisql.com/) (windows), [TablePlus](https://tableplus.com/) (linux, windows e mac) ou outros.
+1. Gerenciador de banco de dados: [DBeaver](https://dbeaver.io) (linux, windows e mac), [HeidiSQL](https://www.heidisql.com/) (windows), [TablePlus](https://tableplus.com/) (mac, windows e linux) ou outros.
 2. Cliente API: [Postman](https://www.postman.com/), [Insomnia](https://insomnia.rest/) ou outros.
 
