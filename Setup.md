@@ -3,7 +3,7 @@ Instruções para configurar e rodar o projeto na máquina local
 Dependências:
 1. Node.js (recomendação [nvm](https://github.com/nvm-sh/nvm))
 2. [yarn](https://yarnpkg.com/) (package manager)
-3. Docker e docker-compose
+3. Docker e docker-compose (alternativas [podman](https://podman.io/) e [podman-compose](https://github.com/containers/podman-compose))
 
 Recomendações:
 1. Gerenciador de banco de dados. Recomendações:
