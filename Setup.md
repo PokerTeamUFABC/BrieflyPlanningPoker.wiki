@@ -5,7 +5,7 @@ Instruções para configurar e rodar o projeto na máquina local
 2. [yarn](https://yarnpkg.com/) (package manager)
 3. Docker e docker-compose (alternativas [podman](https://podman.io/) e [podman-compose](https://github.com/containers/podman-compose))
 
-## Recomendações
+## Ferramentas
 1. Gerenciador de banco de dados. Recomendações:
    * [DBeaver](https://dbeaver.io) (linux, windows e mac)
    * [HeidiSQL](https://www.heidisql.com/) (windows)
