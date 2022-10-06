@@ -1,0 +1,11 @@
+Instruções para configurar e rodar o projeto na máquina local
+
+Dependências:
+1. Node.js (recomendação [nvm](https://github.com/nvm-sh/nvm))
+2. [yarn](https://yarnpkg.com/) (package manager)
+3. Docker e docker-compose
+
+Recomendações:
+1. Gerenciador de banco de dados: [DBeaver](https://dbeaver.io) (linux, windows e mac), [HeidiSQL](https://www.heidisql.com/) (windows), [TablePlus](https://tableplus.com/) (windows e mac) ou outros.
+2. Cliente API: [Postman](https://www.postman.com/), [Insomnia](https://insomnia.rest/) ou outros.
+
