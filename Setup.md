@@ -37,7 +37,7 @@ Também na raiz, no arquivo `docker-compose.yml`, altere as envs do db para os m
       - POSTGRES_PASSWORD=postgres
       - POSTGRES_DB=postgres
 ```
-Suba o banco de dados com `docker-compose up db`.
+Suba o banco de dados com `docker-compose up -d db`.
 
 No arquivo `packages/store/knexfile.ts`, altere as configurações de conexão para acessar o banco.
 > Note: deve ter outra forma de fazer isso sem precisar alterar esse arquivo
