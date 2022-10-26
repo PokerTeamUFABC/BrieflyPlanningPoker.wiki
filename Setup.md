@@ -27,42 +27,47 @@ POSTGRES_USER=postgres
 POSTGRES_PASSWORD=postgres
 POSTGRES_DB=postgres
 POSTGRES_HOST=localhost
+DATABASE_URL=postgres://postgres:postgres@localhost:5432/postgres
 ```
 
-Também na raiz, no arquivo `docker-compose.yml`, altere as envs do db para os mesmos valores definidos acima.
-> Note: deve ter uma forma de usar as envs e não precisar alterar esse arquivo.
-```yaml
-    environment:
-      - POSTGRES_USER=postgres   
-      - POSTGRES_PASSWORD=postgres
-      - POSTGRES_DB=postgres
-```
+Carregue as variáveis de ambiente definidas acima no terminal atual com `source .env`.
+
+
 Suba o banco de dados com `docker-compose up -d db`.
 
-No arquivo `packages/store/knexfile.ts`, altere as configurações de conexão para acessar o banco.
-> Note: deve ter outra forma de fazer isso sem precisar alterar esse arquivo
-```diff
-const config = {
-  client: 'pg',
-  connection: {
-+   user: 'postgres',
-+   password: 'postgres',
-+   host: 'localhost',
-+   port: 5432,
--   connectionString: process.env.DATABASE_URL,
-    ssl: process.env.NODE_END ...
-```
-
-Navegue para `packages/store` e execute `yarn db:up` para subir migrations e seeds.
+Navegue para `packages/store` e execute `yarn db:up` para executar migrations e seeds.
 
 Esse é um bom momento para configurar o cliente de banco de dados e navegar nas tabelas e dados disponíveis.
 
 ### Front-end
-> TODO: preencher .env
+Navegue para `packages/front`
 
-Navegue para `packages/front` e execute `yarn start`
+Copie o arquivo `.env.example` para `.env` preenchendo os valores. Nem todos são necessários, exemplo:
+```env
+VITE_PROD_API_URL=
+VITE_DEV_API_URL=http://localhost:8000
+PROD_ENV=
+PROCFILE=
+PORT=
+DEV=true
+```
+
+Para rodar, execute `yarn start`
 
 ### Back-end
-> TODO: preencher .env
+Navegue para `packages/api`
 
-Navegue para `packages/api` e execute `yarn start`
+Copie o arquivo `.env.example` para `.env` preenchendo os valores. Nem todos são necessários, exemplo:
+```env
+PORT=
+SECRET=some_value_here
+PROD_ENV=
+PROCFILE=
+SERVICE=
+FROM=
+PASSWORD=
+PROD_ENV=
+```
+
+Para rodar, execute `yarn start`
+
